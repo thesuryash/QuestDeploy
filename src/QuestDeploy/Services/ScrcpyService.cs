@@ -45,6 +45,7 @@ public sealed class ScrcpyService
         startInfo.ArgumentList.Add("--max-size=1920");
         startInfo.ArgumentList.Add("--max-fps=60");
         startInfo.ArgumentList.Add("--video-bit-rate=16M");
+        startInfo.ArgumentList.Add("--no-audio");
         startInfo.ArgumentList.Add("--capture-orientation=@");
         if (settings.ViewMode is not CastViewMode.BothEyes)
         {
